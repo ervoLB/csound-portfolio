@@ -37,7 +37,7 @@
   --cp-syn-variable: #7a4f00;
   --cp-syn-string: #2f6b2f;
   --cp-syn-number: #a8380c;
-  --cp-syn-comment: #7a756a;
+  --cp-syn-comment: #706b60;
   --cp-syn-operator: #3d3a33;
   --cp-syn-meta: #a8380c;
   --cp-syn-meta-bg: transparent;
@@ -86,7 +86,7 @@
     --cp-syn-variable: #e8c27a;
     --cp-syn-string: #9ed69e;
     --cp-syn-number: #ff9c70;
-    --cp-syn-comment: #85806f;
+    --cp-syn-comment: #8c8775;
     --cp-syn-operator: #c9c4b6;
     --cp-syn-meta: #ff9c70;
     --cp-syn-meta-bg: transparent;
@@ -126,7 +126,7 @@
   --cp-syn-variable: #e8c27a;
   --cp-syn-string: #9ed69e;
   --cp-syn-number: #ff9c70;
-  --cp-syn-comment: #85806f;
+  --cp-syn-comment: #8c8775;
   --cp-syn-operator: #c9c4b6;
   --cp-syn-meta: #ff9c70;
   --cp-syn-meta-bg: transparent;
