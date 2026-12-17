@@ -2,10 +2,7 @@
  * Builds instruments.json from the CSD files in instruments/. Pure functions so
  * the Vite plugin, the build script and tests share one implementation.
  */
-import { isCsd } from '../engine/csdText';
-import { detectMidi } from '../engine/midiDetect';
-import { parseInstrument } from './parseInstrument';
-import { parseWidgets } from './parseWidgets';
+import { detectMidi, isCsd, parseInstrument, parseWidgets } from 'csound-web-editor/node';
 
 export const MANIFEST_VERSION = 1;
 

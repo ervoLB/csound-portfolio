@@ -1,6 +1,5 @@
 // Development page for the engine (not part of the published site).
-import { CsoundEngine } from '../player/engine/CsoundEngine';
-import { onWasmProgress } from '../player/engine/wasmLoader';
+import { CsoundEngine, onWasmProgress } from '../player';
 
 const HEADER = 'sr = 44100\nksmps = 32\nnchnls = 2\n0dbfs = 1';
 const A = `<CsoundSynthesizer>

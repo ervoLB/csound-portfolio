@@ -2,10 +2,12 @@
 // The wasm is never committed to the repository.
 import { mkdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
+import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const release = JSON.parse(await readFile(join(root, 'player/engine/csoundRelease.json'), 'utf8'));
+const require = createRequire(import.meta.url);
+const release = JSON.parse(await readFile(require.resolve('csound-web-editor/csoundRelease.json'), 'utf8'));
 
 export const cachedWasmPath = join(root, '.cache', 'csound', release.version, 'csound.wasm');
 

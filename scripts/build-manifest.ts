@@ -5,7 +5,7 @@
  */
 import { writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { buildManifest } from '../player/meta/manifest';
+import { buildManifest } from './manifest';
 import { findInstruments, formatProblem } from './instrumentFiles';
 
 const root = resolve(process.cwd());

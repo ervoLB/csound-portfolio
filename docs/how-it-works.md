@@ -10,7 +10,7 @@ your repository                        visitor's browser
 instruments/*.csd ──┐                  index.html + site/  (the page: header, list, layout)
 portfolio.json ─────┤   npm run build        │
 site/, player/ ─────┴──────────────────▶     ▼
-                       dist/ (static)   <csound-player>    (player/: toolbar, editor, controls)
+                       dist/ (static)   <csound-player>    (shared package: toolbar, editor, controls)
                                                │
                                                ▼
                                         Csound engine ── AudioWorklet ── speakers
@@ -25,11 +25,11 @@ site/, player/ ─────┴───────────────�
 | `profile.png` | The profile photo `portfolio.json` points to | Replace it with your own |
 | `site/` | The portfolio page: list, header, layouts (`site/layouts/*.css`) | Freely (see [custom-layouts.md](custom-layouts.md)) |
 | `index.html`, `play.html` | The two pages | Freely |
-| `player/` | The player and the Csound engine | Normally not; updates from the template arrive here |
+| `player/` | Thin shim re-exporting the shared [Csound Web Editor](https://github.com/ervoLB/csound-web-editor) package (player, editor, engine, controls) | Normally not; updates arrive through the package |
 | `scripts/` | Build helpers: the instrument list, the instrument check | Rarely |
 | `tests/` | Unit and browser tests | When you change the code |
 
-`site/` uses the player only through `player/index.ts`, and `player/` never uses `site/`. That separation keeps template updates to `player/` from touching your design.
+`site/` uses the player only through `player/index.ts`, which re-exports `csound-web-editor`; the shared package never uses `site/`. That separation keeps player updates from touching your design.
 
 ## From `.csd` to the site
 
@@ -41,7 +41,7 @@ site/, player/ ─────┴───────────────�
 
 ## Loading Csound
 
-- **Which Csound:** the official `@csound/wasm-bin` WebAssembly build of Csound 7. The version is pinned in `player/engine/csoundRelease.json`. It is never stored in your repository.
+- **Which Csound:** the official `@csound/wasm-bin` WebAssembly build of Csound 7. The version is pinned in the shared `csound-web-editor` package. It is never stored in your repository.
 - **From where:** unpkg.com, which serves it compressed (about 3.3 MB) and lets browsers cache it for a year.
 - **When:** after the page has loaded, while the browser is idle, so it never slows down the first view. Hovering over an instrument starts the download if it hasn't started yet. For visitors with data saving switched on, the download waits for their first click or key press on the page.
 - **How often:** once per visit, and it's usually cached from earlier visits. Switching instruments reuses the same Csound; it only compiles the new CSD.

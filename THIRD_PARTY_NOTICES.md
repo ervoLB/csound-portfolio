@@ -4,8 +4,8 @@
 
 This project does **not** include Csound. The player downloads the official Csound
 WebAssembly build (`@csound/wasm-bin`, `lib/csound.wasm`) at runtime from
-https://unpkg.com/@csound/wasm-bin/ (the exact version is pinned in
-`player/engine/csoundRelease.json`).
+https://unpkg.com/@csound/wasm-bin/ (the exact version is pinned in the shared
+[Csound Web Editor](https://github.com/ervoLB/csound-web-editor) package).
 
 Csound is free software licensed under the GNU Lesser General Public License,
 version 2.1 or later: https://github.com/csound/csound/blob/master/COPYING.
@@ -13,8 +13,9 @@ Source code: https://github.com/csound/csound.
 
 ## Csound reference manual data
 
-`player/editor/opcodes.json` (opcode names, one-line descriptions and syntax
-lines used for autocomplete and hover help) is derived from the Csound
+The shared [Csound Web Editor](https://github.com/ervoLB/csound-web-editor) package's
+`opcodes.json` (opcode names, one-line descriptions and syntax lines used for
+autocomplete and hover help) is derived from the Csound
 Reference Manual (https://csound.com/docs/manual/). The manual is distributed by
 the Csound project under its own license; see the manual's copyright page.
 

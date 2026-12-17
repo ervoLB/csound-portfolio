@@ -9,7 +9,7 @@
 import { readdirSync, readFileSync, realpathSync, statSync } from 'node:fs';
 import { isAbsolute, join, relative, sep } from 'node:path';
 import type { Plugin } from 'vite';
-import { buildManifest } from '../player/meta/manifest';
+import { buildManifest } from './manifest';
 import { findInstruments, formatProblem, INSTRUMENTS_DIR } from './instrumentFiles';
 
 function listFiles(dir: string): string[] {

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { buildManifest } from '../../player/meta/manifest';
-import { parseInstrument, parseReleaseDate } from '../../player/meta/parseInstrument';
+import { parseInstrument, parseReleaseDate } from 'csound-web-editor/node';
+import { buildManifest } from '../../scripts/manifest';
 import { dateKey, hasDates, timelineGroups } from '../../site/timeline';
 import type { InstrumentEntry } from '../../site/config';
 

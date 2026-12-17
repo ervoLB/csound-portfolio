@@ -6,14 +6,18 @@
  */
 import { mkdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
-import { CsoundCore } from '../player/engine/csound-worklet.js';
-import { prepareCsd } from '../player/engine/csdOptions';
-import { classifyLine } from '../player/engine/csoundLog';
-import { detectMidi } from '../player/engine/midiDetect';
-import { inputChannelDefaults, parseInstrument, parseWidgets } from '../player/meta';
-import release from '../player/engine/csoundRelease.json';
+import {
+  CsoundCore,
+  classifyLine,
+  csoundRelease as release,
+  detectMidi,
+  inputChannelDefaults,
+  parseInstrument,
+  parseWidgets,
+  prepareCsd,
+} from 'csound-web-editor/node';
 import { findInstruments, formatProblem } from './instrumentFiles';
-import { buildManifest } from '../player/meta/manifest';
+import { buildManifest } from './manifest';
 
 const SAMPLE_RATE = 48000;
 const BLOCK = 128;

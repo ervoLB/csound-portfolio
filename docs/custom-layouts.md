@@ -318,7 +318,7 @@ The switcher lists layouts in table order, and Alt+1, Alt+2, … follow that ord
 
 Set these on `:root[data-layout='<name>']`. Light values go in the plain block. Dark values go in the two dark blocks.
 
-**Player and page** (defaults in `player/styles/player.css`):
+**Player and page** (defaults in the shared [Csound Web Editor](https://github.com/ervoLB/csound-web-editor) package):
 
 | Token | Used for |
 |---|---|
@@ -338,9 +338,9 @@ Set these on `:root[data-layout='<name>']`. Light values go in the plain block. 
 | `--cp-radius`, `--cp-radius-sm` | Corner radii |
 | `--cp-text-xs`, `--cp-text-sm`, `--cp-text-md`, `--cp-text-lg` | Font sizes inside the player |
 
-**Code editor** (defaults in `player/styles/editor.css`): `--cp-editor-bg`, `--cp-editor-active-line`, `--cp-editor-selection`, `--cp-editor-font-size`, and the syntax colours `--cp-syn-keyword`, `--cp-syn-opcode`, `--cp-syn-variable`, `--cp-syn-string`, `--cp-syn-number`, `--cp-syn-comment`, `--cp-syn-operator`, `--cp-syn-tag`, `--cp-syn-meta` and `--cp-syn-meta-bg` (the `@WIDGET` / `@INSTRUMENT` comments).
+**Code editor** (defaults in the shared [Csound Web Editor](https://github.com/ervoLB/csound-web-editor) package): `--cp-editor-bg`, `--cp-editor-active-line`, `--cp-editor-selection`, `--cp-editor-font-size`, and the syntax colours `--cp-syn-keyword`, `--cp-syn-opcode`, `--cp-syn-variable`, `--cp-syn-string`, `--cp-syn-number`, `--cp-syn-comment`, `--cp-syn-operator`, `--cp-syn-tag`, `--cp-syn-meta` and `--cp-syn-meta-bg` (the `@WIDGET` / `@INSTRUMENT` comments).
 
-**Minimal chrome and text controls** (defaults in `player/styles/minimal.css`): `--cp-statusline-bg`, `--cp-statusline-text`, `--cp-cell-on`, `--cp-cell-off`. The cell values are CSS strings, with the quotes: `'█'`.
+**Minimal chrome and text controls** (defaults in the shared [Csound Web Editor](https://github.com/ervoLB/csound-web-editor) package): `--cp-statusline-bg`, `--cp-statusline-text`, `--cp-cell-on`, `--cp-cell-off`. The cell values are CSS strings, with the quotes: `'█'`.
 
 **Page sizes** (defaults in `site/style.css`):
 

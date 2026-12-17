@@ -178,7 +178,7 @@ npm run test:e2e            # browser tests (Playwright; run `npx playwright ins
 
 ## Csound version and loading
 
-- **Version:** pinned in `player/engine/csoundRelease.json` (currently the official `@csound/wasm-bin` 7.0.0).
+- **Version:** pinned in the shared [Csound Web Editor](https://github.com/ervoLB/csound-web-editor) package (currently the official `@csound/wasm-bin` 7.0.0).
 - **Download:** the 3.3 MB (compressed) `csound.wasm` downloads from unpkg.com after the page has loaded, while the visitor is still reading. The browser caches it for a year, and switching instruments never downloads it again.
 - **Always official:** the site always uses this official build; nothing to configure.
 
@@ -193,7 +193,7 @@ git remote add upstream https://github.com/ervoLB/csound-portfolio.git
 git pull upstream main
 ```
 
-The player lives in `player/` and the page design in `site/`, so updates rarely touch the files you changed.
+The player and editor come from the shared [Csound Web Editor](https://github.com/ervoLB/csound-web-editor) package (re-exported by `player/index.ts`), and the page design lives in `site/`, so updates rarely touch the files you changed.
 
 ## Documentation
 

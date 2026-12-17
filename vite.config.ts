@@ -7,6 +7,10 @@ export default defineConfig({
   // Relative base: the built site works at https://<user>.github.io/<repo>/ and anywhere else.
   base: './',
   plugins: [react(), portfolio()],
+  // Serve the prebuilt package as-is in dev so its relative worklet URL resolves next to dist/.
+  optimizeDeps: {
+    exclude: ['csound-web-editor'],
+  },
   build: {
     target: 'es2022',
     // Browsers without CSS nesting: esbuild flattens the nested layout rules for these targets.
@@ -21,7 +25,7 @@ export default defineConfig({
     },
   },
   test: {
-    include: ['tests/**/*.test.ts', 'tests/**/*.test.tsx', 'player/**/*.test.ts', 'player/**/*.test.tsx'],
+    include: ['tests/**/*.test.ts', 'tests/**/*.test.tsx'],
     setupFiles: ['tests/setup.ts'],
     testTimeout: 30000,
     hookTimeout: 60000,

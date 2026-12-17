@@ -5,7 +5,7 @@
  */
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { PREVIEW_NAMES, type InstrumentSource, type ManifestProblem } from '../player/meta/manifest';
+import { PREVIEW_NAMES, type InstrumentSource, type ManifestProblem } from './manifest';
 
 export const INSTRUMENTS_DIR = 'instruments';
 

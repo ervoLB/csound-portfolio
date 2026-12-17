@@ -4,7 +4,7 @@ The site shows instruments with one custom element, `<csound-player>`. It contai
 
 ## Use it on a page
 
-The player lives in `player/` and is built by Vite with the rest of the site. To add a page of your own, for example a page that shows one instrument:
+The player, editor and Csound engine come from the shared [Csound Web Editor](https://github.com/ervoLB/csound-web-editor) package and are re-exported by `player/index.ts`. To add a page of your own, for example a page that shows one instrument:
 
 1. Create `sub-synth.html` in the project root (this example uses one of the template's example instruments; use the path of your own):
    ```html
@@ -86,4 +86,4 @@ All players on a page share one Csound engine, which is loaded once. Only one in
 
 ## Without the custom element
 
-`createPlayer(container, options)` (exported from `player/index.ts`) mounts the same player into any element. It takes the attributes above as options (`src`, `board`, `editor`, `chrome`, `controls`; the title is `title`, not `title-text`), and resolves with an object that has the same `load`, `play`, `stop`, `run` and `state`.
+`createPlayer(container, options)` (exported from the shared package through `player/index.ts`) mounts the same player into any element. It takes the attributes above as options (`src`, `board`, `editor`, `chrome`, `controls`; the title is `title`, not `title-text`), and resolves with an object that has the same `load`, `play`, `stop`, `run` and `state`.
